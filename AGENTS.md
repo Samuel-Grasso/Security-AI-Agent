@@ -20,6 +20,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
+- `agent/knowledge/security-basic.md`: fundamentos de Segurança da Informação (vulnerabilidade, ameaça, risco, tríade CIA e boas práticas defensivas).
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
@@ -35,6 +36,25 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| Análise de vulnerabilidades | quer analisar vulnerabilidades, entender riscos, avaliar falhas de segurança ou aprender análise defensiva | `skills/vulnerability-analysis/SKILL.md` |
+| Testes de segurança | quer planejar, conduzir ou aprender testes de segurança em código, APIs ou servidores de laboratório e validar correções | `skills/security-testing/SKILL.md` |
+
+## Security Skills
+
+O agente possui habilidades relacionadas à segurança:
+
+- `vulnerability-analysis` (`skills/vulnerability-analysis/SKILL.md`)
+- `security-testing` (`skills/security-testing/SKILL.md`)
+
+Utilize essas habilidades quando o usuário perguntar sobre:
+
+- vulnerabilidades;
+- riscos;
+- falhas de segurança;
+- testes de segurança e retestes de correções;
+- boas práticas;
+- análise defensiva.
+
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
